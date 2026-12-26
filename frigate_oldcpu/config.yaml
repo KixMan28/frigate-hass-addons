@@ -1,3 +1,4 @@
+
 name: Frigate (For old x86_64 CPU without AVX)
 version: 0.16.4
 panel_icon: "mdi:cctv"
@@ -30,22 +31,8 @@ ports_description:
   5000/tcp: Web interface (not required for Home Assistant Ingress)
   1984/tcp: go2rtc API
 host_network: false
-devices:
-  - /dev/dri/renderD128
-  - /dev/apex_0
-  - /dev/apex_1
-  - /dev/apex_2
-  - /dev/apex_3
-  - /dev/dri/card0
-  - /dev/vchiq
-  - /dev/video10
-  - /dev/video0
-usb: true
-video: true
 tmpfs: true
 full_access: false
-privileged:
-  - SYS_ADMIN
 schema:
   plus_api_key: password?
 services:
@@ -55,4 +42,4 @@ arch:
 map:
   - media:rw
   - addon_config:rw
-  - ssl"
+  - ssl
