@@ -1,5 +1,5 @@
 name: Frigate (For old x86_64 CPU without AVX)
-version: 0.14.1
+version: 0.16.4
 panel_icon: "mdi:cctv"
 panel_title: Frigate
 slug: frigate-oldcpu
@@ -46,8 +46,6 @@ tmpfs: true
 full_access: false
 privileged:
   - SYS_ADMIN
-environment:
-  CONFIG_FILE: /config/frigate.yml
 schema:
   plus_api_key: password?
 services:
@@ -55,6 +53,6 @@ services:
 arch:
   - amd64
 map:
-  - "media:rw"
-  - "config:rw"
-  - "ssl"
+  - media:rw
+  - addon_config:rw
+  - ssl"
